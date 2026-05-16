@@ -3,6 +3,8 @@ import os
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Patterns to detect
 BAD_SUBSTRINGS = [
     "import openai",
